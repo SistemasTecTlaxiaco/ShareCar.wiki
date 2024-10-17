@@ -13,7 +13,7 @@
 - **RF–05** Registro de calificaciones y reputación de usuarios y propietarios en blockchain.
 
 ### Descripción
-El sistema deberá gestionar el alquiler de coches entre particulares sin intermediarios. Utilizará **blockchain** para almacenar y verificar las transacciones, calificaciones y pagos mediante **contratos inteligentes**. 
+El sistema deberá gestionar el alquiler de coches entre particulares sin intermediarios. Utilizará **blockchain** para almacenar y verificar las transacciones, calificaciones y pagos mediante **contratos inteligentes**.
 
 ### Datos específicos
 - Marca y modelo del coche.
@@ -33,3 +33,4 @@ Alta.
 
 ### Comentarios
 - El uso de **blockchain** asegura que todas las transacciones y calificaciones sean inmutables y verificables, ofreciendo transparencia y confianza.
+
