@@ -1,4 +1,4 @@
-### A.1 Objetivos del sistema
+
 
 | Código   | OBJ–01 Gestionar los vehículos |
 |----------|--------------------------------|
